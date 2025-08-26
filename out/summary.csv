@@ -1,0 +1,8 @@
+metric,value
+runs,50
+passes,50
+replay_attempts,10
+replay_successes,0
+true_x,2
+recovered_x,2
+nonce_reuse_success,1
